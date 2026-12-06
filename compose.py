@@ -85,7 +85,7 @@ FEATURES = [
     ("rocket", "Iran claims a second F-16 downed",
      "Tehran says it shot down another U.S. jet. No U.S. confirmation.", "Tehran", "CLAIMED"),
     ("burst", "Blast at secret Russian nuclear site kills 5",
-     "Explosion reported at a covert facility; details remain scarce.", "Reports", "REPORTED"),
+     "Explosion reported at a covert facility; details remain scarce.", "CNN", "REPORTED"),
     ("shield", "600,000+ Russian troops dead, says MI6 chief",
      "Britain's spy chief puts Russia's Ukraine death toll past 600,000.", "BBC", "REPORTED"),
     ("gavel", "Bolton jailed 6 months, fined $2.25m",
@@ -121,7 +121,7 @@ ALSO = [
     ("El Ni\u00f1o rains in Ecuador kill 34", "AFP"),
     ("Malang schoolboy dies; bullying in schools in focus", "Kompas"),
     ("Greek tax website knocked offline by cyberattack", "Kathimerini"),
-    ("Google, Mozilla drop P-256 crypto standard after NSA advice", "Reports"),
+    ("Google, Mozilla drop P-256 crypto standard after NSA advice", "Reuters"),
     ("Democrats seek leverage on Iran war funds as shutdown looms; money runs out 11 Dec", "AP"),
 ]
 
@@ -142,7 +142,7 @@ TIMELINE = [
     ("5 DEC 13:17 CST", "Hasan executed at Fort Hood, Texas"),
     ("5 DEC 23:50", "Fujian tunnel fire begins, China"),
     ("5 DEC", "F-16 lost near Strait of Hormuz"),
-    ("6 DEC", "Spain votes; this Sunday edition"),
+    ("6 DEC 00:00 UTC", "Wires close; this Sunday edition"),
 ]
 
 PINS = [  # (lon, lat, label, lead number or None)
@@ -501,7 +501,7 @@ def build(out_path):
         y += len(wl) * 13 * S + 1 * S
     rule(d, M, H - 16 * S, inner, 1)
     f_src = font(SANS, 9)
-    t4 = "Sources: AP · Reuters · AFP · BBC · Xinhua/CCTV · El País · WEF · SEC filings · Premier League · The Sunday Chronicle, 6 December 2026"
+    t4 = "Sources: AP · CNN · Reuters · AFP · BBC · Xinhua/CCTV · El País · WEF · SEC filings · Premier League · The Sunday Chronicle, 6 December 2026"
     d.text((M, H - 13 * S), t4, font=f_src, fill=GRAY)
 
     img2 = img.resize((1024, 1024), Image.LANCZOS)
